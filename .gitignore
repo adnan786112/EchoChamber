@@ -1,0 +1,39 @@
+# =========================
+# Unreal Engine 5 .gitignore
+# =========================
+
+# Compiled binaries (HUGE - auto-generated on build)
+Binaries/
+DerivedDataCache/
+Intermediate/
+Build/
+
+# Saved data (user-specific, auto-generated)
+Saved/
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# JetBrains Rider
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+*.swp
+*~
+
+# UE5 logs
+*.log
+
+# Compiled shaders
+*.shaderbin
+
+# Local user settings
+*.DotSettings.user
